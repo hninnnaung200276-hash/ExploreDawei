@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="Discover the ultimate travel guide with Explore Dawei. Find the best hotels, essential travel tips, and explore the most beautiful, untouched white sand beaches in Dawei.">
+
+<meta name="keywords" content="Explore Dawei, Dawei Travel Guide, Best Hotels in Dawei, Dawei Travel Tips, Beautiful Beach Dawei, Maung Ma Kan Beach, Tanintharyi Travel">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Experience Dawei — The Untouched Coast</title>
+    <style type="text/css">
+        /* Basic Reset and Sticky Footer Setup */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            color: #000000;
+            background-color: #ffffff;
+        }
+
+        /* Header Styles with subtle gradient */
+        header {
+            background: linear-gradient(rgba(44, 62, 80, 0.7), rgba(44, 62, 80, 0.7)),
+                url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 4rem;
+            margin: 0;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            text-shadow: none;
+            font-weight: 700;
+
+        }
+
+        /* Main Layout */
+        #wrapper {
+            display: flex;
+            flex: 1;
+            flex-direction: column;
+        }
+
+        /* Sidebar Styling */
+        #nav {
+            background: #d2e1f3;
+            width: 100%;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        #nav h3 {
+            margin-top: 0;
+            color: #232524;
+            border-bottom: 2px solid #4a2f2e;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        #nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        #nav ul li {
+            margin-bottom: 12px;
+        }
+
+        #nav ul a {
+            color: #323432;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        #nav ul a:hover {
+            color: #0077ff;
+            padding-left: 5px;
+        }
+
+        */ #nav h3 {
+            margin-top: 0;
+        }
+
+        #nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        #nav ul li {
+            margin-bottom: 10px;
+        }
+
+        #nav ul a {
+            color: #060706;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        #nav ul a:hover {
+            transition: 0.3s;
+        }
+
+        #nav ul a:hover {
+            color: #0077ff;
+            padding-left: 5px;
+        }
+
+        /* Main Content Styling */
+        #content {
+            flex: 1;
+            padding: 40px 20px;
+        }
+
+        h2 {
+            color: #60769fe6;
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Fast Facts Section */
+        .fact-box {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin: 2rem 0;
+            background-color: rgb(120, 185, 246);
+            padding: 20px;
+            border-radius: 12px;
+
+        }
+
+        .fact-item {
+            text-align: center;
+        }
+
+        .fact-item strong {
+            display: block;
+            color: #000000;
+            font-size: 1.2rem;
+        }
+
+        /* Video Styling */
+        .video-container {
+            margin: 30px 0;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            background: #eeeae3;
+        }
+
+        .video-container video {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .highlight {
+            font-style: italic;
+            color: #555;
+            border-left: 4px solid #1e82eee6;
+            padding-left: 20px;
+            margin: 25px 0;
+            font-size: 1.1rem;
+        }
+
+        /* Footer Styling */
+        .site-footer {
+            background-color: rgb(120, 185, 246);
+      
+            color: #000000;
+            padding: 40px 20px 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-section {
+            flex: 1;
+            margin: 10px;
+            min-width: 250px;
+        }
+
+        .footer-section h3,
+        .footer-section h4 {
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .footer-section p {
+           font-size: 15px;
+            font-weight: 500;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        /* Links Styling */
+        .footer-section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-section ul li a {
+            color: rgb(0, 4, 255);
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .footer-section ul li a:hover {
+            text-decoration: underline;
+            opacity: 0.8;
+        }
+
+        /* Bottom Copyright Bar */
+        .footer-bottom {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(0, 0, 0, 0.2);
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        /* Responsive Breakpoint: Desktop */
+        @media (min-width: 768px) {
+            #wrapper {
+                flex-direction: row;
+            }
+
+            #nav {
+                width: 200px;
+                border-right: 1px solid #99c4e9e6;
+            }
+
+            #content {
+                padding: 10px 60px;
+            }
+        }
+
+        h3 {
+            color: #60769fe6;
+
+        }
+
+        
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Explore Dawei</h1>
+        <p>Myanmar's Best Kept Coastal Secret</p>
+    </header>
+
+    <div id="wrapper">
+        <nav id="nav">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html"> Home</a></li>
+                <li><a href="destinations.html"> Destinations</a></li>
+                <li><a href="best hotels.html"> Best Hotels</a></li>
+                <li><a href="travel_tips.html"> Travel Tips</a></li>
+                <li><a href="./contact.html">Contact Us</a></li>
+            </ul>
+
+            <h3>Resources</h3>
+            <ul>
+                <li><a href="maps.html"> Area Maps</a></li>
+                <li><a href="weather.html"> Weather Info</a></li>
+            </ul>
+        </nav>
+        <main id="content">
+            <h2>A Sanctuary Awaits</h2>
+            <p>Welcome to <strong>Dawei</strong>, a sanctuary of golden sands and sapphire waters where time slows down
+                to the rhythm of the tides. Unlike the bustling tourist hubs, Dawei offers a rare glimpse into untouched
+                paradise.</p>
+
+            <div class="fact-box">
+                <div class="fact-item"><strong>10+</strong>Pristine Beaches</div>
+                <div class="fact-item"><strong>Local</strong>Fresh Local Seafood</div>
+                <div class="fact-item"><strong>Zero</strong>Crowds</div>
+                <div class="fact-item"><strong>Pure</strong>Authentic Dawei</div>
+            </div>
+
+            <div class="video-container">
+                <video controls
+                    poster="./0-02-06-951decb5b5198f2218e4d647a7b514b166e7828e7df2da954abdd29880138945_d68416179d061924.mp4">
+                    <source
+                        src="./0-02-06-951decb5b5198f2218e4d647a7b514b166e7828e7df2da954abdd29880138945_d68416179d061924.mp4"
+                        type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <p class="highlight">"In Dawei, the only footprints in the sand are likely to be your own."</p>
+
+            <h3 class="DD">Why Visit Dawei?</h3>
+            <p>Known for its colonial-era architecture and its proximity to the stunning Maungmagan Beach, Dawei is the
+                gateway to the <strong>Myeik Archipelago</strong>. Whether you are riding a motorbike through coconut
+                groves or watching the sunset over the Andaman Sea, every moment here feels like a hidden treasure
+                discovered.</p>
+        </main>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-section about">
+                <h4>Explore Dawei</h4>
+                <p>A sanctuary of golden sands and sapphire waters. Discover the hidden gem of Myanmar.</p>
+            </div>
+
+            <div class="footer-section links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./destinations.html">Destinations</a></li>
+                    <li><a href="./best hotels.html">Hotels</a></li>
+                    <li><a href="./contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section contact">
+                <h4>Contact Info</h4>
+                <p>📧 info@exploredawei.com</p>
+                <p>📞 +95 456 165 109</p>
+                <p>📍 Dawei, Tanintharyi, Myanmar</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Travel Guide | Designed by Maung Shine</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

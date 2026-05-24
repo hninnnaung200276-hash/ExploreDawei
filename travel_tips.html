@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="Discover the ultimate travel guide with Explore Dawei. Find the best hotels, essential travel tips, and explore the most beautiful, untouched white sand beaches in Dawei.">
+
+<meta name="keywords" content="Explore Dawei, Dawei Travel Guide, Best Hotels in Dawei, Dawei Travel Tips, Beautiful Beach Dawei, Maung Ma Kan Beach, Tanintharyi Travel">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Travel Tips — Explore Dawei</title>
+    <style type="text/css">
+        /* Base Styles (Matching your theme) */
+           body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            color: #000000;
+            background-color: #ffffff;
+        }
+
+        /* Header Styles with subtle gradient */
+        header {
+            background: linear-gradient(rgba(44, 62, 80, 0.7), rgba(44, 62, 80, 0.7)), 
+                        url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 4rem;
+            margin: 0;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            text-shadow: none;
+            font-weight: 700;
+            
+        }
+
+        /* Main Layout */
+         #wrapper {
+            display: flex;
+            flex: 1;
+            flex-direction: column;
+        }
+
+        /* Sidebar Styling */
+        #nav {
+            background: #d2e1f3;
+            width: 100%;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+      #nav h3 { 
+            margin-top: 0; 
+            color: #232524; 
+            border-bottom: 2px solid #4a2f2e;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        #nav ul { list-style: none; padding: 0; }
+        #nav ul li { margin-bottom: 12px; }
+        #nav ul a { 
+            color: #323432; 
+            text-decoration: none; 
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        #nav ul a:hover { color: #0077ff; padding-left: 5px; } */
+        #nav h3 { margin-top: 0; }
+        #nav ul { list-style: none; padding: 0; }
+        #nav ul li { margin-bottom: 10px; }
+        #nav ul a { color:#060706; text-decoration: none; font-weight: bold; }
+        #nav ul a:hover {  transition: 0.3s;}
+        #nav ul a:hover { color: #0077ff; padding-left: 5px; }
+        
+
+        /* --- Travel Tips Styles --- */
+        .tip-box {
+            background: #f9f9f9;
+            border-left: 4px solid  #1e82eee6;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .tip-box h3 {
+            margin-top: 0;
+            color: #202120;
+            display: flex;
+            align-items: center;
+        }
+
+        .tip-box h3::before {
+            content: "💡";
+            margin-right: 10px;
+        }
+
+        .checklist {
+            list-style: none;
+            padding: 0;
+        }
+
+        .checklist li {
+            padding-left: 25px;
+            position: relative;
+            margin-bottom: 8px;
+        }
+
+        .checklist li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: rgb(78, 140, 232);
+            font-weight: bold;
+        }
+
+        .warning-box {
+            background: #fff3e0;
+            border: 1px solid #ffcc80;
+            padding: 15px;
+            border-radius: 8px;
+            color: #e65100;
+            font-weight: bold;
+        }
+
+        /* Footer Styling */
+        .site-footer {
+            background-color: rgb(120, 185, 246);
+        
+            color: #000000;
+            padding: 40px 20px 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-section {
+            flex: 1;
+            margin: 10px;
+            min-width: 250px;
+        }
+
+        .footer-section h3,
+        .footer-section h4 {
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .footer-section p {
+           font-size: 15px;
+            font-weight: 500;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        /* Links Styling */
+        .footer-section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-section ul li a {
+            color: rgb(0, 4, 255);
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .footer-section ul li a:hover {
+            text-decoration: underline;
+            opacity: 0.8;
+        }
+
+        /* Bottom Copyright Bar */
+        .footer-bottom {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(0, 0, 0, 0.2);
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        /* Responsive Breakpoint: Desktop */
+        @media (min-width: 768px) {
+            #wrapper {
+                flex-direction: row;
+            }
+
+            #nav {
+                width: 200px;
+                border-right: 1px solid #99c4e9e6;
+            }
+
+            #content {
+                padding: 10px 60px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Explore Dawei</h1>
+        <p>Myanmar's Best Kept Coastal Secret</p>
+
+    </header>
+
+    <div id="wrapper">
+         <nav id="nav">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html"> Home</a></li>
+                <li><a href="destinations.html"> Destinations</a></li>
+                <li><a href="best hotels.html"> Best Hotels</a></li>
+                <li><a href="travel_tips.html"> Travel Tips</a></li>
+                <li><a href="./contact.html"> Contact Us</a></li>
+            </ul>
+            
+            <h3>Resources</h3>
+            <ul>
+                <li><a href="maps.html"> Area Maps</a></li>
+                <li><a href="weather.html"> Weather Info</a></li>
+            </ul>
+        </nav>
+
+        <main id="content">
+            <h2>Essential Travel Tips</h2>
+            <p>Make your journey to Dawei smooth, safe, and respectful with these local insights.</p>
+            
+            <div class="tip-box">
+                <h3>When to Visit</h3>
+                <p>The best time to visit Dawei is during the <strong>cool, dry season (October to February)</strong>. During the monsoon season (June to September), many beach resorts close due to heavy rains.</p>
+            </div>
+
+            <div class="tip-box">
+                <h3>Packing Checklist</h3>
+                <ul class="checklist">
+                    <li>Sunscreen and biodegradable insect repellent.</li>
+                    <li>Lightweight, breathable cotton clothing.</li>
+                    <li>Sturdy sandals or flip-flops.</li>
+                    <li>A reusable water bottle to reduce plastic waste.</li>
+                </ul>
+            </div>
+
+            <div class="tip-box">
+                <h3>Local Etiquette</h3>
+                <p>Dawei is culturally conservative. Please remember to:</p>
+                <ul class="checklist">
+                    <li>Dress modestly when visiting villages or pagodas (cover shoulders and knees).</li>
+                    <li>Always remove shoes before entering a home or temple.</li>
+                    <li>Ask permission before taking photos of local residents.</li>
+                </ul>
+            </div>
+           
+
+            <div class="warning-box">
+                ⚠️ Note: ATM access can be limited outside the main town area. Always carry enough local currency (Kyat) for small purchases and transportation.
+            </div>
+
+        </main>
+    </div>
+
+  <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-section about">
+                <h4>Explore Dawei</h4>
+                <p>A sanctuary of golden sands and sapphire waters. Discover the hidden gem of Myanmar.</p>
+            </div>
+
+            <div class="footer-section links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./destinations.html">Destinations</a></li>
+                    <li><a href="./best hotels.html">Hotels</a></li>
+                    <li><a href="./contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section contact">
+                <h4>Contact Info</h4>
+                <p>📧 info@exploredawei.com</p>
+                <p>📞 +95 456 165 109</p>
+                <p>📍 Dawei, Tanintharyi, Myanmar</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Travel Guide | Designed by Maung Shine</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>
